@@ -1,0 +1,97 @@
+{
+  "user_input": "what is webots controler",
+  "intent": "intent_type='qa' confidence=0.95 reasoning=\"The user is asking for a definition or explanation of 'webots controller', which indicates a question-and-answer intent.\"",
+  "next_step": "end",
+  "conversation_history": [
+    {
+      "user_input": "what is kalman filter",
+      "agent_intent": "qa",
+      "agent_response_text": "The Kalman filter is an algorithm that uses a series of measurements observed over time, containing statistical noise and other inaccuracies, to produce estimates of unknown variables that tend to be more precise than those based on a single measurement alone. It is commonly used in robotics for localization and state estimation, where it combines measurements from various sensors to improve accuracy.",
+      "tools_used": [],
+      "sources": [
+        "7"
+      ],
+      "timestamp": "2025-08-15T05:44:04.516165",
+      "session_id": "4632f077-614d-49b1-a844-45ceffc860d0",
+      "user_id": "Osama"
+    },
+    {
+      "user_input": "what is webots controler",
+      "agent_intent": "qa",
+      "agent_response_text": "The Webots controller is a system designed for an adapted E-Puck robot that utilizes a planar LiDAR to construct a discrete map of a maze, maintain the robot's orientation, and compute shortest paths for exploration and task execution. It operates as a Belief-Desire-Intention (BDI) agent, addressing issues like dead-reckoning drift and range data ambiguity through various techniques including grid-based wall inference and wavefront planning.",
+      "tools_used": [],
+      "sources": [
+        "1",
+        "4",
+        "8"
+      ],
+      "timestamp": "2025-08-15T05:44:26.505252",
+      "session_id": "4632f077-614d-49b1-a844-45ceffc860d0",
+      "user_id": "Osama"
+    }
+  ],
+  "conversation_summary": "",
+  "active_documents": [
+    "1",
+    "4",
+    "8"
+  ],
+  "current_response": {
+    "question": "what is webots controler",
+    "answer": "The Webots controller is a system designed for an adapted E-Puck robot that utilizes a planar LiDAR to construct a discrete map of a maze, maintain the robot's orientation, and compute shortest paths for exploration and task execution. It operates as a Belief-Desire-Intention (BDI) agent, addressing issues like dead-reckoning drift and range data ambiguity through various techniques including grid-based wall inference and wavefront planning.",
+    "sources": [
+      "1",
+      "4",
+      "8"
+    ],
+    "confidence": 0.9,
+    "timestamp": "2023-10-01 12:00:00+00:00"
+  },
+  "tools_used": [],
+  "session_id": "4632f077-614d-49b1-a844-45ceffc860d0",
+  "user_id": "Osama",
+  "messages": [
+    {
+      "content": "what is kalman filter",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null,
+      "example": false
+    },
+    {
+      "content": "The Kalman filter is an algorithm that uses a series of measurements observed over time, containing statistical noise and other inaccuracies, to produce estimates of unknown variables that tend to be more precise than those based on a single measurement alone. It is commonly used in robotics for localization and state estimation, where it combines measurements from various sensors to improve accuracy.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    },
+    {
+      "content": "what is webots controler",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null,
+      "example": false
+    },
+    {
+      "content": "The Webots controller is a system designed for an adapted E-Puck robot that utilizes a planar LiDAR to construct a discrete map of a maze, maintain the robot's orientation, and compute shortest paths for exploration and task execution. It operates as a Belief-Desire-Intention (BDI) agent, addressing issues like dead-reckoning drift and range data ambiguity through various techniques including grid-based wall inference and wavefront planning.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  ]
+}
