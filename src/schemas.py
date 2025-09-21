@@ -16,7 +16,7 @@ class AnswerResponse(BaseModel):
 class UserIntent(BaseModel):
     """Structured output for intent classification."""
     intent_type: Literal["qa", "summarization", "calculation", "unknown"] = Field(...)
-    confidence: float = Field(..., ge=0.0, le=1.0)
+    confidence: float = Field(..., ge=0.0, le=1.0, description="Confidence score between 0 and 1")
     reasoning: str = Field(..., description="Explanation for the classification")
 
 
@@ -26,7 +26,7 @@ class CalculationResponse(BaseModel):
     result: float = Field(..., description="Numeric result of the expression")
     steps: List[str] = Field(default_factory=list, description="Step-by-step explanation")
     explanation: str = Field(..., description="Clear textual explanation of the calculation")
-    confidence: float = Field(..., ge=0.0, le=1.0)
+    confidence: float = Field(..., ge=0.0, le=1.0, description="Confidence score between 0 and 1")
 
 
 class SummaryResponse(BaseModel):
@@ -34,7 +34,7 @@ class SummaryResponse(BaseModel):
     summary: str
     key_points: List[str] = Field(default_factory=list)
     sources: List[str] = Field(default_factory=list)
-    confidence: float = Field(..., ge=0.0, le=1.0)
+    confidence: float = Field(..., ge=0.0, le=1.0, description="Confidence score between 0 and 1")
     timestamp: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
 
 

@@ -1,0 +1,58 @@
+{
+  "user_input": "what is kalman filter",
+  "intent": "intent_type='qa' confidence=0.95 reasoning='The user is asking for information about the Kalman filter, which indicates a question-and-answer intent.'",
+  "next_step": "end",
+  "conversation_history": [
+    {
+      "user_input": "what is kalman filter",
+      "agent_intent": "qa",
+      "agent_response_text": "The Kalman filter is a mathematical method used for estimating the state of a dynamic system from a series of incomplete and noisy measurements. It operates by predicting the future state of the system and then updating this prediction based on new measurements, effectively minimizing the mean of the squared errors. It is commonly used in robotics for tasks such as localization and sensor fusion.",
+      "tools_used": [],
+      "sources": [
+        "7"
+      ],
+      "timestamp": "2025-09-21T05:54:10.052652Z",
+      "session_id": "5b80e71f-9bcf-4e8c-94a7-2945010312e6",
+      "user_id": "anonymous"
+    }
+  ],
+  "conversation_summary": "",
+  "active_documents": [
+    "7"
+  ],
+  "current_response": {
+    "question": "what is kalman filter",
+    "answer": "The Kalman filter is a mathematical method used for estimating the state of a dynamic system from a series of incomplete and noisy measurements. It operates by predicting the future state of the system and then updating this prediction based on new measurements, effectively minimizing the mean of the squared errors. It is commonly used in robotics for tasks such as localization and sensor fusion.",
+    "sources": [
+      "7"
+    ],
+    "confidence": 0.9,
+    "timestamp": "2023-10-05 12:00:00+00:00"
+  },
+  "tools_used": [],
+  "session_id": "5b80e71f-9bcf-4e8c-94a7-2945010312e6",
+  "user_id": "anonymous",
+  "messages": [
+    {
+      "content": "what is kalman filter",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": null,
+      "example": false
+    },
+    {
+      "content": "The Kalman filter is a mathematical method used for estimating the state of a dynamic system from a series of incomplete and noisy measurements. It operates by predicting the future state of the system and then updating this prediction based on new measurements, effectively minimizing the mean of the squared errors. It is commonly used in robotics for tasks such as localization and sensor fusion.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": null,
+      "example": false,
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  ]
+}

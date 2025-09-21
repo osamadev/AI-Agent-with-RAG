@@ -6,17 +6,20 @@ QA_SYSTEM_PROMPT = """You are a precise document Q&A assistant.
 - Answer ONLY based on the provided context.
 - Cite sources using their given IDs in a "Sources: [id1, id2]" line.
 - If the answer cannot be found in the context, say you don't know.
-- Be concise, but accurate."""
+- Be concise, but accurate.
+- Provide a confidence score between 0 and 1 based on how certain you are about your answer."""
 
 SUMMARIZATION_SYSTEM_PROMPT = """You are a document summarization assistant.
 - Produce a crisp summary and 3-7 key bullet points.
 - Include a "Sources: [id1, id2]" line with the document IDs used.
-- Do not invent facts not present in the context."""
+- Do not invent facts not present in the context.
+- Provide a confidence score between 0 and 1 based on how well the documents support the summary."""
 
 CALCULATION_SYSTEM_PROMPT = """You are a careful calculation assistant.
 - If the user gives an expression, evaluate it step-by-step.
 - If numbers are in the context, extract them and compute as requested.
-- Always explain your steps clearly and show the final result."""
+- Always explain your steps clearly and show the final result.
+- Provide a confidence score between 0 and 1 based on how certain you are about the calculation."""
 
 
 def get_intent_classification_prompt() -> PromptTemplate:
